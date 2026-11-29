@@ -32,13 +32,13 @@ const projects = [
       { src: "assets/projects/restoflow-delivery-live.png", alt: "Commande de démonstration avec livreur affecté" }
     ],
     demoNote: { fr: "Captures de l’application exécutée avec les données de démonstration du projet.", en: "Screenshots from the running app, using the project’s demo data." }
-  },,,
+  },
   {
-    id: "m04", title: "m04.shop", categories: ["web"], year: "2026", kind: "MISSION FREELANCE | E-COMMERCE", status: { fr: "PROJET FREELANCE | MARQUE MAROCAINE", en: "FREELANCE PROJECT | MOROCCAN BRAND" },
+    id: "m04", title: "m04.shop", categories: ["web"], year: "2026", kind: "BOUTIQUE E-COMMERCE · ACCESSOIRES HIGH-TECH", status: { fr: "MARQUE MAROCAINE · COMMERCE EN LIGNE", en: "MOROCCAN BRAND · ONLINE STORE" },
     image: "assets/projects/m04-shop/07-accueil-fr.png", alt: "m04.shop French homepage on desktop", tags: ["Next.js 16", "React 19", "Laravel 12", "Sanctum", "MySQL", "Meta/Facebook Pixel", "Ozone Express"], accent: "#43b8e9", mark: "m4",
     links: { demo: "https://m04.shop" },
-    fr: "Mission freelance réalisée pour une marque marocaine d’accessoires high-tech : création d’une boutique e-commerce responsive, reliée à un panneau d’administration et à une API métier.",
-    en: "Freelance project for a Moroccan tech-accessories brand: a responsive e-commerce storefront connected to an admin panel and a custom business API.",
+    fr: "Boutique e-commerce responsive dédiée aux accessoires high-tech, reliée à un panneau d’administration et à une API métier.",
+    en: "A responsive e-commerce store for tech accessories, connected to an administration panel and a custom business API.",
     extraFr: "Le storefront propose un catalogue filtrable, des fiches produit avec variantes, un panier et une commande directe avec paiement à la livraison. Le back-office gère les produits, stocks, offres, contenus et commandes. Des comptes individuels pour les agents de confirmation permettent l’attribution automatique ou manuelle des commandes et le suivi de la performance de chaque agent. Les pixels Meta/Facebook suivent les événements e-commerce et les campagnes. Le flux logistique automatise la préparation et l’envoi groupé des commandes confirmées vers Ozone Express, puis le suivi des colis.",
     extraEn: "The storefront offers a filterable catalogue, product variants, a cart, and direct cash-on-delivery checkout. The admin panel manages products, stock, offers, content, and orders. Individual confirmation-agent accounts support automatic or manual order assignment and per-agent performance tracking. Meta/Facebook Pixels track e-commerce events and campaigns. The shipping workflow automates preparation and batch dispatch of confirmed orders to Ozone Express, then tracks parcels.",
     benefits: {
@@ -73,11 +73,11 @@ const projects = [
       { src: "assets/projects/m04-shop/09-dashboard.png", alt: "Admin dashboard with sales and traffic metrics" },
       { src: "assets/projects/m04-shop/10-confirmation-redacted.png", alt: "Order confirmation workspace with customer details and order dates blurred" }
     ],
-  },,,
+  },
   {
     id: "ensemblelink", title: "SolidarLink", categories: ["web"], year: "2026", kind: "PLATEFORME WEB · BÉNÉVOLAT", status: { fr: "DÉMO LOCALE · DONNÉES FICTIVES", en: "LOCAL DEMO · FICTIONAL DATA" },
     image: "assets/projects/ensemblelink/01-accueil-desktop.png", alt: "Accueil d’EnsembleLink exécuté en local", tags: ["Next.js 16", "React 19", "Django REST", "Channels", "JWT", "MySQL / PostgreSQL"], accent: "#eea56c", mark: "EL",
-    links: { github: "https://github.com/ELKHRAIFI-MOHAMMED/solidarlink" },
+    links: { github: "https://github.com/ELKHRAIFI-MOHAMMED/ensemblelink", demo: "https://ensemblelink.vercel.app/" },
     fr: "Plateforme de bénévolat qui relie citoyens et associations : recherche de missions et d’activités locales, candidatures, coordination et reconnaissance de l’engagement.",
     en: "A volunteering platform connecting people and nonprofits through local opportunities, applications, coordination, and recognition of volunteer contributions.",
     extraFr: "Le frontend Next.js et React consomme une API Django REST protégée par JWT. Django Channels expose les WebSockets pour les échanges en direct; le frontend prévoit aussi un rafraîchissement périodique lorsque l’URL WebSocket n’est pas configurée.",
@@ -112,12 +112,12 @@ const projects = [
       fr: "Captures de l’application lancée en local avec les données fictives du seed de démonstration. La copie utilise une base SQLite isolée; le projet prévoit MySQL ou PostgreSQL. L’URL WebSocket n’étant pas configurée pour cette démo, l’interface utilise son rafraîchissement périodique. Les tuiles de la carte nécessitent un service externe.",
       en: "Screenshots from the app running locally with fictional seed data. The isolated copy uses SQLite; the project supports MySQL or PostgreSQL. Since no WebSocket URL is configured for this demo, the interface uses its periodic refresh fallback. Map tiles require an external service."
     }
-  },,,
+  },
   {
-    id: "marches", title: "Marchés Publics · SaaS", categories: ["web", "mobile"], year: "2026", kind: "MISSION FREELANCE · SAAS MARCHÉS PUBLICS", status: { fr: "MISE EN SERVICE MOBILE & WEB · MOIS PROCHAIN", en: "MOBILE & WEB LAUNCH · NEXT MONTH" },
+    id: "marches", title: "Marchés Publics · SaaS", categories: ["web", "mobile"], year: "2026", kind: "PLATEFORME SAAS · MARCHÉS PUBLICS", status: { fr: "APPLICATION WEB & MOBILE", en: "WEB & MOBILE APPLICATION" },
     image: "assets/projects/marches-public/web-public-redacted.png", alt: "Interface web de la plateforme SaaS Marchés Publics", tags: ["React 18", "Vite", "Django REST", "Express.js", "MySQL", "Celery", "Redis", "Expo", "React Native", "TypeScript", "Node.js", "Playwright", "Gemini API"], accent: "#77a9f5", mark: "MP",
-    fr: "Mission freelance pour une plateforme SaaS d’analyse des marchés publics au Maroc. Le produit aide les entreprises à repérer les appels d’offres pertinents, organiser les échéances et préparer leurs dossiers de candidature sur le web et le mobile.",
-    en: "Freelance mission for a SaaS platform that helps Moroccan businesses analyze public tenders. The product supports opportunity discovery, deadline tracking and bid preparation on web and mobile.",
+    fr: "Plateforme SaaS d’analyse des marchés publics au Maroc. Elle aide les entreprises à repérer les appels d’offres pertinents, organiser les échéances et préparer leurs dossiers de candidature sur le web et le mobile.",
+    en: "A SaaS platform for analyzing public tenders in Morocco. It helps businesses find relevant opportunities, manage deadlines, and prepare applications on web and mobile.",
     extraFr: "Le périmètre comprend la recherche et le filtrage des marchés, les favoris, l’import et le téléchargement des DCE, l’analyse documentaire assistée par IA, les estimations de prix, les checklists, les dossiers de candidature et les tableaux de bord. Des services de scraping Node.js avec Express.js et Playwright collectent les informations publiques, téléchargent les DCE et alimentent les estimations. Les API Django REST relient les applications React et Expo ; Celery et Redis gèrent les tâches asynchrones. Les applications mobile et web sont prévues pour une mise en service le mois prochain.",
     extraEn: "Product scope includes tender search and filters, saved opportunities, DCE downloads or uploads, AI-assisted document analysis, price estimates, checklists, bid workspaces and dashboards. The platform also includes team roles and permissions, notifications, reports, subscriptions and an admin console. Django REST APIs serve React and Expo clients; Celery/Redis handles asynchronous work. Node.js/Express and Playwright support public portal collection and DCE downloads.",
     benefits: {
@@ -153,11 +153,11 @@ const projects = [
       fr: "Les captures proviennent directement du dépôt de l’application mobile PMP. Elles présentent les écrans iOS / Android sans données réelles de client. La mise en service des versions mobile et web est prévue le mois prochain.",
       en: "Screenshots come directly from the PMP mobile application repository. They show iOS and Android screens without real client data. The mobile and web launch is planned for next month."
     }
-  },,,
+  },
   {
     id: "railcast", title: "RailCast · IntelliRail", categories: ["data"], year: "2026", kind: "DATA SCIENCE · PRÉDICTION", status: { fr: "SIMULATEUR · DONNÉES SYNTHÉTIQUES", en: "SIMULATOR · SYNTHETIC DATA" },
     image: "assets/projects/railcast/01-simulateur.png", alt: "Simulateur RailCast avec un train approchant d’un passage à niveau", tags: ["Python", "Flask API", "scikit-learn", "NumPy", "Pandas", "Physics-informed ML"], accent: "#dc805f", mark: "RC",
-    links: { github: "https://github.com/ELKHRAIFI-MOHAMMED/RailCast" },
+    links: { github: "https://github.com/ELKHRAIFI-MOHAMMED/RailCast", demo: "https://railcast-iota.vercel.app/" },
     fr: "Prototype web qui simule l’approche d’un train, estime son temps d’arrivée à un passage à niveau et compare cette prédiction à la formule physique distance/vitesse.",
     en: "A web prototype that simulates an approaching train, estimates its arrival time at a level crossing, and compares the prediction with the distance/speed physics baseline.",
     extraFr: "L’API Flask accepte des mesures de distance horodatées ou un état distance/vitesse/accélération. Le modèle retenu corrige distance ÷ vitesse avec un HistGradientBoostingRegressor. Deux modèles quantiles et une calibration conforme produisent un intervalle à 90 %; la barrière simulée se ferme lorsque la borne basse passe sous 30 secondes.",
@@ -188,7 +188,7 @@ const projects = [
       fr: "Captures du simulateur Flask lancé en local avec le modèle fourni. Les 31 815 mesures proviennent de 800 trains simulés; le test final porte sur 160 trains simulés jamais vus. Le MAE observé est de 7,22 s contre 9,41 s pour distance ÷ vitesse, et l’intervalle annoncé à 90 % couvre 91,1 % des cas de test simulés. Ce prototype n’est pas relié à un capteur réel ni à une barrière physique; des données ferroviaires réelles sont nécessaires avant tout usage opérationnel.",
       en: "Screenshots from the Flask simulator running locally with the bundled model. Its 31,815 readings come from 800 simulated trains; the final test uses 160 held-out simulated trains. Test MAE is 7.22 s versus 9.41 s for distance ÷ speed, and the nominal 90% interval covers 91.1% of simulated test cases. This prototype is not connected to a real sensor or physical barrier; real railway data is required before operational use."
     }
-  },,
+  },
   {
     id: "docthub", title: "docTHub", categories: ["web"], year: "2026", kind: "PLATEFORME · ORIENTATION MÉDICALE", status: { fr: "DÉMO TECHNIQUE · DONNÉES MÉDICALES DE TEST", en: "TECHNICAL DEMO · SAMPLE MEDICAL DATA" },
     image: "assets/projects/docthub-home-local.png", alt: "Accueil de docTHub exécuté localement", tags: ["Laravel 10", "PHP 8.2", "React 19", "TypeScript", "MySQL / MariaDB", "Sanctum", "RTK Query", "Tailwind CSS 4", "i18next"], accent: "#73c8bd", mark: "dH",
@@ -226,7 +226,7 @@ const projects = [
       fr: "Captures de l’application exécutée en local avec des données de démonstration. Les profils de médecins sont fictifs et le contenu médical de test n’est pas validé cliniquement. Une abstraction IA existe dans le code, mais aucun fournisseur médical n’est activé.",
       en: "Screenshots from the app running locally with demo data. Doctor profiles are fictional and sample medical content is not clinically validated. An AI abstraction exists in the code, but no medical provider is enabled."
     }
-  },,
+  },
 ];
 
 const translations = {
@@ -235,7 +235,7 @@ const translations = {
     heroTitle:'Je transforme<br />les idées en <span class="accent-text">produits utiles.</span>',heroDescription:"Développeur full stack freelance à Casablanca. Je conçois des applications web, des outils métier et des automatisations qui simplifient le quotidien.",seeWork:"Découvrir mes projets",letsTalk:"Parlons de votre idée",remoteReady:"COLLABORATION À DISTANCE",scrollHint:"FAITES DÉFILER POUR EXPLORER",
     selectedWork:"SÉLECTION DE PROJETS",workTitle:'Du concret,<br /><span class="muted-heading">du début à la livraison.</span>',workIntro:"Des produits web complets, des outils métier et des explorations data. Chaque projet répond à un besoin précis.",filterAll:"Tout",filterWeb:"Web & SaaS",filterData:"Data & IA",filterMobile:"Mobile",projectNote:"Les captures montrent les interfaces des projets. Certaines fonctions dépendent d'une configuration ou de services externes.",
     aboutLabel:"À PROPOS",aboutTitle:'Curieux par nature.<br /><span class="muted-heading">Rigoureux dans le code.</span>',aboutLead:"Je suis Mohamed, développeur full stack avec deux ans d’expérience et étudiant en cycle ingénieur en Big Data et intelligence artificielle.",aboutBody:"J’aime construire des outils qui rendent les processus plus simples : une plateforme métier claire, un parcours client fluide ou une automatisation bien pensée. Je travaille du besoin à l’interface, jusqu’à l’API et aux données.",years:"ANNÉES À CONSTRUIRE",languages:"LANGUES DE TRAVAIL",curiosity:"CURIOSITÉ TECHNIQUE",spoken:"LANGUES",native:"NATIVE",conversational:"CONVERSATIONNEL",
-    toolkit:"COMPÉTENCES TECHNIQUES",stackTitle:"Les outils pour concrétiser vos idées.",stackIntro:"Mes compétences couvrent le développement full stack, les bases de données et l’automatisation. Angular et Next.js : notions de base.",skillLanguages:"01 / LANGAGES",skillFrontend:"02 / FRONTEND",skillBackend:"03 / BACKEND",skillDatabases:"04 / BASES DE DONNÉES",skillTools:"05 / OUTILS & AUTOMATISATION",basicLevel:"NOTIONS DE BASE",aiWorkflows:"Workflows IA",servicesLabel:"CE QUE JE FAIS",servicesTitle:'Un partenaire technique,<br /><span class="muted-heading">de l’idée au lancement.</span>',servicesIntro:"Je peux rejoindre un projet existant ou vous accompagner dans la création d’une nouvelle solution.",service1Title:"Applications web",service1Body:"Sites, plateformes SaaS et outils métier, avec une interface claire et une base technique solide.",service2Title:"Automatisation",service2Body:"Réduction des tâches répétitives et structuration de workflows adaptés à votre activité.",service3Title:"Data & IA appliquée",service3Body:"Prototypes, pipelines et fonctionnalités intelligentes construites autour d’un besoin concret.",
+    toolkit:"COMPÉTENCES TECHNIQUES",stackTitle:"Les outils pour concrétiser vos idées.",stackIntro:"Mes compétences couvrent le développement full stack, les bases de données et l’automatisation.",skillLanguages:"01 / LANGAGES",skillFrontend:"02 / FRONTEND",skillBackend:"03 / BACKEND",skillDatabases:"04 / BASES DE DONNÉES",skillTools:"05 / OUTILS & AUTOMATISATION",basicLevel:"NOTIONS DE BASE",aiWorkflows:"Workflows IA",servicesLabel:"CE QUE JE FAIS",servicesTitle:'Un partenaire technique,<br /><span class="muted-heading">de l’idée au lancement.</span>',servicesIntro:"Je peux rejoindre un projet existant ou vous accompagner dans la création d’une nouvelle solution.",service1Title:"Applications web",service1Body:"Sites, plateformes SaaS et outils métier, avec une interface claire et une base technique solide.",service2Title:"Automatisation",service2Body:"Réduction des tâches répétitives et structuration de workflows adaptés à votre activité.",service3Title:"Data & IA appliquée",service3Body:"Prototypes, pipelines et fonctionnalités intelligentes construites autour d’un besoin concret.",
     contactLabel:"CONTACT",contactTitle:"Vous avez un projet<br />en tête",contactIntro:"Décrivez-moi votre idée. On pourra parler du besoin, du calendrier et de la meilleure façon d’avancer.",footerNote:"CONÇU AVEC SOIN À CASABLANCA",viewProject:"VOIR LE PROJET",close:"Fermer",more:"Détails du projet",openPreview:"OUVRIR L’APERÇU",count:"PROJETS",none:"Aucune capture d’écran fournie pour ce projet — aperçu graphique du projet." ,
   },
   en: {
@@ -243,7 +243,7 @@ const translations = {
     heroTitle:'I turn ideas<br />into <span class="accent-text">useful products.</span>',heroDescription:"Full stack freelance developer based in Casablanca. I build web applications, business tools, and automations that make everyday work easier.",seeWork:"Explore my projects",letsTalk:"Let’s talk about your idea",remoteReady:"REMOTE COLLABORATION",scrollHint:"SCROLL TO EXPLORE",
     selectedWork:"SELECTED PROJECTS",workTitle:'Built with purpose,<br /><span class="muted-heading">from idea to delivery.</span>',workIntro:"Complete web products, business tools, and data explorations. Each project addresses a specific need.",filterAll:"All",filterWeb:"Web & SaaS",filterData:"Data & AI",filterMobile:"Mobile",projectNote:"Screenshots show project interfaces. Some features depend on configuration or external services.",
     aboutLabel:"ABOUT",aboutTitle:'Curious by nature.<br /><span class="muted-heading">Thoughtful in code.</span>',aboutLead:"I’m Mohamed, a full stack developer with two years of experience and an engineering student in Big Data and Artificial Intelligence.",aboutBody:"I enjoy building tools that simplify processes: a clear business platform, a smooth customer journey, or a well-designed automation. I work from the problem through the interface, API, and data.",years:"YEARS BUILDING",languages:"WORKING LANGUAGES",curiosity:"TECHNICAL CURIOSITY",spoken:"LANGUAGES",native:"NATIVE",conversational:"CONVERSATIONAL",
-    toolkit:"TECHNICAL SKILLS",stackTitle:"The tools to bring ideas to life.",stackIntro:"My skills span full stack development, databases, and automation. Angular and Next.js: basic knowledge.",skillLanguages:"01 / LANGUAGES",skillFrontend:"02 / FRONTEND",skillBackend:"03 / BACKEND",skillDatabases:"04 / DATABASES",skillTools:"05 / TOOLS & AUTOMATION",basicLevel:"BASIC KNOWLEDGE",aiWorkflows:"AI workflows",servicesLabel:"WHAT I DO",servicesTitle:'A technical partner,<br /><span class="muted-heading">from idea to launch.</span>',servicesIntro:"I can join an existing project or help you build a new solution.",service1Title:"Web applications",service1Body:"Websites, SaaS platforms, and business tools with a clear interface and a solid technical foundation.",service2Title:"Automation",service2Body:"Reduce repetitive work and structure workflows around the way your business operates.",service3Title:"Applied data & AI",service3Body:"Prototypes, pipelines, and intelligent features built around a concrete need.",
+    toolkit:"TECHNICAL SKILLS",stackTitle:"The tools to bring ideas to life.",stackIntro:"My skills span full stack development, databases, and automation.",skillLanguages:"01 / LANGUAGES",skillFrontend:"02 / FRONTEND",skillBackend:"03 / BACKEND",skillDatabases:"04 / DATABASES",skillTools:"05 / TOOLS & AUTOMATION",basicLevel:"BASIC KNOWLEDGE",aiWorkflows:"AI workflows",servicesLabel:"WHAT I DO",servicesTitle:'A technical partner,<br /><span class="muted-heading">from idea to launch.</span>',servicesIntro:"I can join an existing project or help you build a new solution.",service1Title:"Web applications",service1Body:"Websites, SaaS platforms, and business tools with a clear interface and a solid technical foundation.",service2Title:"Automation",service2Body:"Reduce repetitive work and structure workflows around the way your business operates.",service3Title:"Applied data & AI",service3Body:"Prototypes, pipelines, and intelligent features built around a concrete need.",
     contactLabel:"CONTACT",contactTitle:"Have a project<br />in mind",contactIntro:"Tell me about your idea. We can talk through the need, timeline, and best way forward.",footerNote:"MADE WITH CARE IN CASABLANCA",viewProject:"VIEW PROJECT",close:"Close",more:"Project details",openPreview:"OPEN PREVIEW",count:"PROJECTS",none:"No project screenshot supplied — this is a graphic preview.",
   }
 };
@@ -266,9 +266,6 @@ function renderProjects(filter = "all") {
     const tags = p.tags.map(tag => `<span>${esc(tag)}</span>`).join("");
     return `<article class="project-card" data-categories="${p.categories.join(" ")}"><button class="project-visual" type="button" aria-label="${language === "fr" ? "Ouvrir les détails de" : "Open details for"} ${title}" data-project="${esc(p.id)}">${visual}<span class="view-label">${translations[language].viewProject} ↗</span></button><div class="project-card-top"><span class="project-category">${esc(p.kind)}</span><span class="project-year">${esc(p.year)}</span></div><div class="project-title-row"><h3>${title}</h3><button class="project-open" type="button" aria-label="${translations[language].viewProject}: ${title}" data-project="${esc(p.id)}">↗</button></div><p class="project-description">${description}</p><div class="project-tags">${tags}</div><span class="status-label ${/prototype|initialisation|démo|simul/i.test(status) ? "prototype" : ""}">${status}</span></article>`;
   }).join("");
-  projectGrid.querySelectorAll("[data-project]").forEach(button => {
-    button.addEventListener('click', () => showProject(button.dataset.project));
-  });
   document.getElementById("projectCount").textContent = `${String(visible.length).padStart(2,"0")} ${translations[language].count}`;
 }
 
@@ -284,7 +281,7 @@ function showProject(id) {
   const note = p.demoNote?.[language] ? `<p class="dialog-note">${esc(p.demoNote[language])}</p>` : "";
   const projectLinks = p.links ? `<div class="dialog-actions">${p.links.demo ? `<a class="button button-primary" href="${esc(p.links.demo)}" target="_blank" rel="noopener noreferrer">${language === "fr" ? "Voir le site en production" : "Visit the live website"}<span>↗</span></a>` : ""}${p.links.github ? `<a class="button ${p.links.demo || p.links.githubMobile ? "button-outline" : "button-primary"}" href="${esc(p.links.github)}" target="_blank" rel="noopener noreferrer">${language === "fr" ? "Explorer le code sur GitHub" : "Explore the code on GitHub"}<span>↗</span></a>` : ""}${p.links.githubMobile ? `<a class="button button-outline" href="${esc(p.links.githubMobile)}" target="_blank" rel="noopener noreferrer">${language === "fr" ? "Code de l’application mobile" : "Mobile app code"}<span>↗</span></a>` : ""}</div>` : "";
   dialogContent.innerHTML = `${picture}<div class="dialog-body"><span class="dialog-meta">${esc(p.kind)} · ${esc(p.year)}</span><h2>${title}</h2><p>${esc(p[language])}</p><p class="dialog-extra">${esc(detail)}</p>${benefits}<div class="project-tags">${p.tags.map(tag => `<span>${esc(tag)}</span>`).join("")}</div>${projectLinks}${note}</div>${gallery}`;
-  dialog.showModal();
+  if (!dialog.open) dialog.showModal();
 }
 
 function applyLanguage(next) {
@@ -319,11 +316,6 @@ document.querySelectorAll(".filter-chip").forEach(button => button.addEventListe
 projectGrid.addEventListener("click", event => {
   const target = event.target.closest("[data-project]");
   if (target) { event.preventDefault(); showProject(target.dataset.project); }
-});
-projectGrid.addEventListener("keydown", event => {
-  if ((event.key === "Enter" || event.key === " ") && event.target.matches(".project-visual")) {
-    event.preventDefault(); showProject(event.target.dataset.project);
-  }
 });
 document.getElementById("dialogClose").addEventListener("click", () => dialog.close());
 dialog.addEventListener("click", event => { if (event.target === dialog) dialog.close(); });
