@@ -164,7 +164,7 @@ const projects = [
     extraEn: "The Flask API accepts timestamped distance readings or a distance/speed/acceleration state. The selected model corrects distance ÷ speed with an HistGradientBoostingRegressor. Two quantile models and conformal calibration produce a 90% interval; the simulated barrier closes when its lower bound falls below 30 seconds.",
     benefits: {
       fr: [
-        "Simulate trois comportements de train : vitesse constante, freinage et accélération; les curseurs règlent distance, vitesse et intensité.",
+        "Simule trois comportements de train : vitesse constante, freinage et accélération; les curseurs règlent distance, vitesse et intensité.",
         "Estime la vitesse et l’accélération depuis des mesures de distance bruitées prises toutes les 0,5 seconde.",
         "Affiche le temps prédit, la formule distance/vitesse, l’intervalle à 90 % et l’état simulé de la barrière.",
         "Trace pendant le trajet le temps restant réel et prédit, l’intervalle, la formule physique et le seuil de fermeture.",
