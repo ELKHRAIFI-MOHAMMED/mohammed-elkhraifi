@@ -1,7 +1,7 @@
 const projects = [
   {
     id: "restoflow", title: "RestoFlow", categories: ["web"], year: "2026", kind: "TEMPLATE WEB · FAST-FOOD", status: { fr: "V2 · DÉMONSTRATION COMMERCIALE", en: "V2 · COMMERCIAL DEMO" },
-    image: "assets/projects/restoflow-v2-home.png", alt: "Accueil mobile-first de la démonstration RestoFlow V2", tags: ["React 19", "Django REST", "PostgreSQL", "WhatsApp"], accent: "#d9aa62", mark: "RF",
+    image: "assets/projects/restoflow-current/home-desktop.png", alt: "Accueil actuel de RestoFlow avec le prix courant du Double Cheese Burger", tags: ["React 19", "Django REST", "PostgreSQL", "WhatsApp"], accent: "#d9aa62", mark: "RF",
     links: { github: "https://github.com/ELKHRAIFI-MOHAMMED/resto", demo: "https://resto-skqm.vercel.app/" },
     fr: "V2 d’une solution de commande personnalisable pour restaurants : menu trilingue, offres à composer, codes promo et commandes WhatsApp, avec administration et application livreur.",
     en: "Version 2 of a customizable restaurant ordering solution, with a trilingual menu, build-your-own offers, promo codes, WhatsApp orders, an admin area, and a courier app.",
@@ -28,15 +28,14 @@ const projects = [
       ]
     },
     galleryImages: [
-      { src: "assets/projects/restoflow-v2-home.png", alt: "Accueil de la démonstration RestoFlow V2" },
-      { src: "assets/projects/restoflow-v2-menu.png", alt: "Menu responsive et offres composables" },
-      { src: "assets/projects/restoflow-v2-dashboard.png", alt: "Tableau de bord avec indicateurs et filtres de période" },
-      { src: "assets/projects/restoflow-v2-coupons.png", alt: "Administration des codes promo" },
-      { src: "assets/projects/restoflow-v2-menu-import.png", alt: "Import de menu avec aperçu des résultats" },
-      { src: "assets/projects/restoflow-v2-qr-menu.png", alt: "QR code trilingue du menu et carte de table A6" },
-      { src: "assets/projects/restoflow-v2-courier-mobile.png", alt: "Application mobile du livreur et commandes à livrer" }
+      { src: "assets/projects/restoflow-current/home-mobile.png", alt: "Accueil RestoFlow dans sa version mobile actuelle" },
+      { src: "assets/projects/restoflow-current/menu-desktop.png", alt: "Carte actuelle du restaurant avec catégories et offres" },
+      { src: "assets/projects/restoflow-current/product-desktop.png", alt: "Fiche actuelle du Double Cheese Burger avec ses options" },
+      { src: "assets/projects/restoflow-current/offer-desktop.png", alt: "Composition d’une offre dans la version actuelle" },
+      { src: "assets/projects/restoflow-current/cart-desktop.png", alt: "Panier actuel avec articles et prix du menu de démonstration" },
+      { src: "assets/projects/restoflow-current/checkout-coupon-mobile.png", alt: "Commande mobile avec le code promo BIENVENUE appliqué" }
     ],
-    demoNote: { fr: "Captures de la V2 exécutée localement avec le restaurant fictif Derb Smash. Les commandes et chiffres affichés sont des données de démonstration ; WhatsApp y est simulé.", en: "Screenshots of V2 running locally with the fictional Derb Smash restaurant. Orders and figures are demo data; WhatsApp is simulated." }
+    demoNote: { fr: "Captures prises le 18 décembre 2026 sur la version actuelle de l’application locale et son API de démonstration. Restaurant, menu et commandes sont fictifs ; aucun message WhatsApp n’est envoyé.", en: "Screenshots captured on December 18, 2026 from the current local app and its demo API. The restaurant, menu, and orders are fictional; no WhatsApp messages are sent." }
   },
   {
     id: "m04", title: "m04.shop", categories: ["web"], year: "2026", kind: "BOUTIQUE E-COMMERCE · ACCESSOIRES HIGH-TECH", status: { fr: "MARQUE MAROCAINE · COMMERCE EN LIGNE", en: "MOROCCAN BRAND · ONLINE STORE" },
