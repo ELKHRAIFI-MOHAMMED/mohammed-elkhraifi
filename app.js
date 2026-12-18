@@ -1,37 +1,42 @@
 const projects = [
   {
-    id: "restoflow", title: "RestoFlow", categories: ["web"], year: "2026", kind: "TEMPLATE WEB · FAST-FOOD", status: { fr: "SOLUTION RÉUTILISABLE · PERSONNALISABLE", en: "REUSABLE · CUSTOMIZABLE TEMPLATE" },
-    image: "assets/projects/restoflow-offer-builder-live.png", alt: "Interface réelle de composition d'une offre RestoFlow", tags: ["React 19", "Django REST", "PostgreSQL", "WhatsApp"], accent: "#d9aa62", mark: "RF",
+    id: "restoflow", title: "RestoFlow", categories: ["web"], year: "2026", kind: "TEMPLATE WEB · FAST-FOOD", status: { fr: "V2 · DÉMONSTRATION COMMERCIALE", en: "V2 · COMMERCIAL DEMO" },
+    image: "assets/projects/restoflow-v2-home.png", alt: "Accueil mobile-first de la démonstration RestoFlow V2", tags: ["React 19", "Django REST", "PostgreSQL", "WhatsApp"], accent: "#d9aa62", mark: "RF",
     links: { github: "https://github.com/ELKHRAIFI-MOHAMMED/resto", demo: "https://resto-skqm.vercel.app/" },
-    fr: "Template e-commerce réutilisable pour les restaurants fast-food au Maroc : menu en ligne administrable, commandes directes et offres composables par les clients.",
-    en: "Reusable e-commerce template for fast-food restaurants in Morocco, with an editable online menu, direct ordering, and customer-built offers.",
-    extraFr: "RestoFlow donne au restaurant un canal de commande qui lui appartient. En dirigeant ses clients vers son propre menu, il peut réduire sa dépendance aux marketplaces et la part des commandes soumise à leurs commissions.",
-    extraEn: "RestoFlow gives the restaurant its own ordering channel. By directing customers to its menu, a restaurant can reduce its reliance on marketplaces and the share of orders subject to their commissions.",
+    fr: "V2 d’une solution de commande personnalisable pour restaurants : menu trilingue, offres à composer, codes promo et commandes WhatsApp, avec administration et application livreur.",
+    en: "Version 2 of a customizable restaurant ordering solution, with a trilingual menu, build-your-own offers, promo codes, WhatsApp orders, an admin area, and a courier app.",
+    extraFr: "RestoFlow évolue en démonstration commerciale réutilisable : chaque restaurant configure son identité visuelle, son accueil et son référencement, puis déploie sa propre instance. La V2 ajoute un tableau de bord avec périodes et indicateurs, l’import de menus Excel/CSV et la création de QR codes imprimables. En mode démo, les commandes sont fictives et WhatsApp est simulé.",
+    extraEn: "RestoFlow is now a reusable commercial demo: each restaurant can configure its branding, homepage, and SEO, then deploy its own instance. V2 adds a date-range analytics dashboard, Excel/CSV menu import, and printable menu QR codes. Demo orders are fictional and WhatsApp is simulated.",
     benefits: {
       fr: [
-        "Menu et prix gérés depuis l’administration : catégories, plats, suppléments, disponibilités et photos.",
-        "Commande depuis le lien du restaurant, puis récapitulatif prêt à envoyer sur WhatsApp.",
-        "Packs promotionnels configurables : le restaurant fixe les groupes et les choix autorisés, le client compose son offre selon ses envies.",
-        "Suivi du statut des commandes, affectation manuelle ou automatique des livreurs par zone et application dédiée aux livreurs.",
-        "Expérience en français, arabe (RTL) et anglais, adaptée au mobile."
+        "Tableau de bord avec chiffres du jour, périodes personnalisées, panier moyen, répartition livraison/retrait et graphiques.",
+        "Codes promo fixes ou en pourcentage, avec minimum d’achat, dates et limites d’utilisation ; réductions calculées côté serveur.",
+        "Import de menus Excel/CSV avec aperçu, détection des erreurs et doublons avant validation.",
+        "QR code du menu téléchargeable en PNG/SVG et carte de table A6 imprimable, en trois langues.",
+        "Identité, couleurs, page d’accueil et SEO configurables ; menu et prix gérés depuis l’administration.",
+        "Offres composables, commandes WhatsApp, suivi des statuts, affectation manuelle ou automatique des livreurs par zone et application dédiée.",
+        "Parcours responsive en français, arabe (RTL) et anglais, avec thèmes clair et sombre."
       ],
       en: [
-        "Manage the menu and prices from the admin area: categories, dishes, add-ons, availability, and photos.",
-        "Customers order from the restaurant’s own link, then get an order summary ready to send on WhatsApp.",
-        "Configurable promotions: restaurants define offer groups and eligible choices; customers build a pack to suit them.",
-        "Track order status, assign couriers manually or automatically by delivery zone, and give couriers a dedicated app.",
-        "Mobile-ready experience in French, Arabic (RTL), and English."
+        "Dashboard with today's figures, custom date ranges, average basket, delivery/pickup split, and charts.",
+        "Fixed-amount or percentage promo codes with minimum spend, dates, and usage limits; discounts are calculated server-side.",
+        "Import Excel/CSV menus with a preview and error and duplicate checks before applying changes.",
+        "Downloadable menu QR codes in PNG/SVG and a printable A6 table card, in three languages.",
+        "Configurable branding, colours, homepage, and SEO; manage menu and prices from the admin area.",
+        "Build-your-own offers, WhatsApp order hand-off, order tracking, manual or automatic courier assignment by zone, and a dedicated courier app.",
+        "Responsive French, Arabic (RTL), and English experience, with light and dark themes."
       ]
     },
     galleryImages: [
-      { src: "assets/projects/restoflow-home-live.png", alt: "Accueil et menu mis en avant de RestoFlow" },
-      { src: "assets/projects/restoflow-menu-live.png", alt: "Menu du restaurant et offres composables" },
-      { src: "assets/projects/restoflow-admin-dashboard-live.png", alt: "Tableau de bord de gestion du restaurant" },
-      { src: "assets/projects/restoflow-admin-offers-live.png", alt: "Administration des offres et des packs" },
-      { src: "assets/projects/restoflow-admin-rules-live.png", alt: "Règles de composition d’une offre dans l’administration" },
-      { src: "assets/projects/restoflow-delivery-live.png", alt: "Commande de démonstration avec livreur affecté" }
+      { src: "assets/projects/restoflow-v2-home.png", alt: "Accueil de la démonstration RestoFlow V2" },
+      { src: "assets/projects/restoflow-v2-menu.png", alt: "Menu responsive et offres composables" },
+      { src: "assets/projects/restoflow-v2-dashboard.png", alt: "Tableau de bord avec indicateurs et filtres de période" },
+      { src: "assets/projects/restoflow-v2-coupons.png", alt: "Administration des codes promo" },
+      { src: "assets/projects/restoflow-v2-menu-import.png", alt: "Import de menu avec aperçu des résultats" },
+      { src: "assets/projects/restoflow-v2-qr-menu.png", alt: "QR code trilingue du menu et carte de table A6" },
+      { src: "assets/projects/restoflow-v2-courier-mobile.png", alt: "Application mobile du livreur et commandes à livrer" }
     ],
-    demoNote: { fr: "Captures de l’application exécutée avec les données de démonstration du projet.", en: "Screenshots from the running app, using the project’s demo data." }
+    demoNote: { fr: "Captures de la V2 exécutée localement avec le restaurant fictif Derb Smash. Les commandes et chiffres affichés sont des données de démonstration ; WhatsApp y est simulé.", en: "Screenshots of V2 running locally with the fictional Derb Smash restaurant. Orders and figures are demo data; WhatsApp is simulated." }
   },
   {
     id: "m04", title: "m04.shop", categories: ["web"], year: "2026", kind: "BOUTIQUE E-COMMERCE · ACCESSOIRES HIGH-TECH", status: { fr: "MARQUE MAROCAINE · COMMERCE EN LIGNE", en: "MOROCCAN BRAND · ONLINE STORE" },
