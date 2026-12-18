@@ -2,7 +2,7 @@ const projects = [
   {
     id: "restoflow", title: "RestoFlow", categories: ["web"], year: "2026", kind: "TEMPLATE WEB · FAST-FOOD", status: { fr: "V2 · DÉMONSTRATION COMMERCIALE", en: "V2 · COMMERCIAL DEMO" },
     image: "assets/projects/restoflow-current/home-desktop.png", alt: "Accueil actuel de RestoFlow avec le prix courant du Double Cheese Burger", tags: ["React 19", "Django REST", "PostgreSQL", "WhatsApp"], accent: "#d9aa62", mark: "RF",
-    links: { github: "https://github.com/ELKHRAIFI-MOHAMMED/resto", demo: "https://resto-skqm.vercel.app/" },
+    links: { github: "https://github.com/ELKHRAIFI-MOHAMMED/resto", demo: "https://resto-n9s8.vercel.app/" },
     fr: "V2 d’une solution de commande personnalisable pour restaurants : menu trilingue, offres à composer, codes promo et commandes WhatsApp, avec administration et application livreur.",
     en: "Version 2 of a customizable restaurant ordering solution, with a trilingual menu, build-your-own offers, promo codes, WhatsApp orders, an admin area, and a courier app.",
     extraFr: "RestoFlow évolue en démonstration commerciale réutilisable : chaque restaurant configure son identité visuelle, son accueil et son référencement, puis déploie sa propre instance. La V2 ajoute un tableau de bord avec périodes et indicateurs, l’import de menus Excel/CSV et la création de QR codes imprimables. En mode démo, les commandes sont fictives et WhatsApp est simulé.",
